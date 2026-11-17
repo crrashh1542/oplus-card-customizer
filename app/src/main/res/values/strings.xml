@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">欧加卡包助手</string>
+    <string name="xposed_description">自定义 ColorOS NFC 卡片的卡面，支持本地图片与网络图片</string>
+
+    <!-- 主页 -->
+    <string name="title_card_list">欧加卡包助手</string>
+    <string name="subtitle_card_list">打开钱包 App 再进入卡包页面，即可自动识别全部本地卡片，点右上角刷新同步</string>
+    <string name="action_refresh">刷新</string>
+    <string name="empty_list">未识别到卡片</string>
+    <string name="empty_list_hint">请先打开钱包 App 并进入卡包页面，再回到本页刷新，以保证模块可以读取卡片。</string>
+    <string name="card_title_index">卡片 %1$d</string>
+    <!-- 主页 LSP 状态卡片 -->
+    <string name="status_activated_title">LSPosed 已激活</string>
+    <string name="status_inactive_title">LSPosed 未激活</string>
+    <string name="status_inactive_hint">未连接到 LSPosed 服务，请启用本模块并勾选对应的作用域后重启本模块。</string>
+    <string name="status_framework">%1$s</string>
+    <string name="status_framework_fallback">LSPosed 服务已连接</string>
+    <string name="status_module_running">钱包进程：已注入 (v1)</string>
+    <string name="status_module_stopped">钱包进程：未运行</string>
+    <string name="status_wallet_version">钱包版本：%1$s</string>
+    <string name="status_wallet_missing">钱包应用：未安装</string>
+    <!-- 主页 NFC 卡片类型 -->
+    <string name="type_transit">交通卡</string>
+    <string name="type_door">门禁卡</string>
+    <string name="type_bank">银行卡</string>
+    <string name="type_qr">乘车码</string>
+    <string name="type_other">其他</string>
+    <string name="card_balance">余额：%1$s 元</string>
+
+    <!-- 卡面预览页 -->
+    <string name="title_preview">卡面预览</string>
+    <string name="action_close">关闭</string>
+    <string name="action_save">保存</string>
+    <string name="preview_hint">拖动移动，双指缩放，双击复位</string>
+    <string name="action_pick_image">选择图片</string>
+    <string name="action_reset_face">重置卡面</string>
+    <string name="action_import_face">导入卡面</string>
+    <string name="action_export_face">导出卡面</string>
+    <string name="desc_pick_image">从相册选择一张图片作为卡面</string>
+    <string name="desc_reset_face">将此卡的卡面重置为默认图片</string>
+    <string name="desc_import_face">导入 zip 格式的卡面，注意此操作会覆盖当前所做的所有更改</string>
+    <string name="desc_export_face">将当前更改后的卡面与相关配置导出为 zip</string>
+    <string name="msg_face_reset">已重置为默认卡面</string>
+    <string name="slider_zoom">缩放</string>
+    <string name="slider_offset_x">水平位置</string>
+    <string name="slider_offset_y">垂直位置</string>
+    <string name="snap_title">自动吸附</string>
+    <string name="snap_summary">拖动图片时自动对齐中心线</string>
+    <!-- 提示 -->
+    <string name="msg_face_saved">卡面保存成功</string>
+    <string name="msg_wallet_offline">钱包进程未运行，请打开钱包 App 并进入卡包页面后再重试</string>
+    <string name="msg_exported">卡面已导出到 %1$s</string>
+    <string name="msg_export_failed">卡面导出失败！</string>
+</resources>
